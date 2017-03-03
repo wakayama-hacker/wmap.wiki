@@ -1,5 +1,3 @@
-# Windows での動かし方
-
 # 環境（インストールが必要なソフト）
 - Gitクライアント:[GitHub Desktop](https://desktop.github.com/)
 - 仮想環境:[VirtualBox](https://www.virtualbox.org/)
