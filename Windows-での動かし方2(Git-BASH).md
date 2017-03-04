@@ -1,5 +1,6 @@
 # 環境（インストールが必要なソフト）
 - シェル:[Git BASH](https://git-for-windows.github.io/)
+
 node.jsが無い場合
 - node.jsをバージョン管理:[nodist](https://github.com/marcelklehr/nodist/releases
 )
