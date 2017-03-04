@@ -9,25 +9,10 @@
 - [https://git-for-windows.github.io/](https://git-for-windows.github.io/)からダウンロード
 - ダウンロードしたセットアップEXEをインストール
 
-### [nodist](https://github.com/marcelklehr/nodist)のインストール
-- [https://github.com/marcelklehr/nodist/releases](https://github.com/marcelklehr/nodist/releases)からダウンロード
-- ダウンロードしたセットアップEXEをインストール
-
-
 ## アプリ開発環境の設定作業
 1. Git BASHを管理者権限で起動する。
    - スタートメニュー -> 【プログラムとファイルの検索】に「Git BASH」を入力 
    - 「Git BASH」が表示されたら、右クリックし「管理者として実行」を選択
-
-1. 最新版のnode.jsをインストール
-   ```
-   nodist latest
-   ```
-
-1. gulpをインストール
-   ```
-   npm install -g gulp
-   ```
 
 ## 開発環境を作る
 1. [wnew](https://github.com/wakayama-hacker/wnew)のサイトから必要なファイルをダウンロード
