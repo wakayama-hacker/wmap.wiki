@@ -1,10 +1,18 @@
 # 環境（インストールが必要なソフト）
 - シェル:[Git BASH](https://git-for-windows.github.io/)
+node.jsが無い場合
+- node.jsをバージョン管理:[nodist](https://github.com/marcelklehr/nodist/releases
+)
 
 # アプリ開発環境の構築手順
 ## 必要なソフトのインストール
 ### [Git BASH](https://git-for-windows.github.io/)のインストール
 - [https://git-for-windows.github.io/](https://git-for-windows.github.io/)からダウンロード
+- ダウンロードしたセットアップEXEをインストール
+
+node.jsが無い場合
+### [nodist](https://github.com/marcelklehr/nodist)のインストール
+- [https://github.com/marcelklehr/nodist/releases](https://github.com/marcelklehr/nodist/releases)からダウンロード
 - ダウンロードしたセットアップEXEをインストール
 
 ## アプリ開発環境の設定作業
