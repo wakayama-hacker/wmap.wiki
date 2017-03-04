@@ -1,7 +1,5 @@
 # 環境（インストールが必要なソフト）
 - シェル:[Git BASH](https://git-for-windows.github.io/)
-- node.jsをバージョン管理:[nodist](https://github.com/marcelklehr/nodist/releases
-)
 
 # アプリ開発環境の構築手順
 ## 必要なソフトのインストール
